@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-11-27T19:43:38.598Z",
- "total": 120,
+ "actualizado": "2026-11-28T18:35:20.222Z",
+ "total": 121,
  "noticias": [
   {
    "titulo": "Gestión de documentos para la Conferencia Distrital en alta mar",
@@ -1690,6 +1690,18 @@
    "resumen": "Digital newsstand featuring 7000+ of the world’s most popular newspapers & magazines. Enjoy unlimited reading on up to 5 devices with 7-day free trial.",
    "intentos": 1,
    "v": 2
+  },
+  {
+   "titulo": "Club Rotario Santo Domingo Colonial juramenta nueva directiva 2019-2020",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOanUwT25pUzhNSmhFVDJYUEF2RmlKeGhTaS1scTk1RUN5cUVJYkVEbGpnWXJYeTJPNFlZSE1lejNFWkdQREh0TzFzZXNfYkZBd3E2YndLMkVNaWZvcFpheHJCLXloRE1NaGRZS2VzNTdja1o2Mjc4TGFOZGRYNDlsQVZZaU54UW1kYS1MZDIzOWJmZjJzVVhmazdlWGdOWmwzbnFMa296RXlsTHZWdmNXZGNNZFY?oc=5",
+   "fuente": "elcaribe.com.do",
+   "fecha": "2019-08-08T07:00:00.000Z",
+   "tipo": "prensa",
+   "visto": "2026-11-28T18:35:19.781Z",
+   "id": "1iq9ll1",
+   "revisado": true,
+   "original": "https://www.elcaribe.com.do/panorama/pais/club-rotario-santo-domingo-colonial-juramenta-nueva-directiva-2019-2020/",
+   "intentos": 1
   },
   {
    "titulo": "Club Rotario Barahona reconoce director CONAVIHSIDA Víctor Terrero",
