@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-11-28T18:35:20.222Z",
- "total": 121,
+ "actualizado": "2026-11-29T18:56:36.379Z",
+ "total": 122,
  "noticias": [
   {
    "titulo": "Gestión de documentos para la Conferencia Distrital en alta mar",
@@ -1313,6 +1313,27 @@
    "foto": "img/1iil8fv.webp"
   },
   {
+   "titulo": "Fundación Regalo de Vida del Rotary Club de SD y otras instituciones cambian vida a niños con cardiopatía congénita",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWkVoMENqNllLWUNxSk92amQ1MzBEWDhLWGkwakppRzVaZXF6Yjhua3F6TVM5M2g5Ry1fMjdmcHlVSjFMNU5DRGNxOThoR1RGS1A4VzZhQnFReUFZN1BFdGxMeGhHZXJ1MjdYazZ4bVR5cUN5NnVob1lRbWFoTlhJZVUzNXlYT01HLW5acHQ4d3FLeE1BSHA5ZllzN01XWWNkbVBaalQ0RGdQZm8yT2czWFgxUjAtbW9Ma2w5ci03U3NPNFdpRzBpV3RIYXVvcmhKNGpndnk3MDd1U2doSkE?oc=5",
+   "fuente": "El Nuevo Diario",
+   "fecha": "2024-02-21T08:00:00.000Z",
+   "tipo": "prensa",
+   "visto": "2026-11-29T18:56:35.393Z",
+   "id": "sqi5fp",
+   "revisado": true,
+   "original": "https://elnuevodiario.com.do/fundacion-regalo-de-vida-del-rotary-club-de-sd-y-otras-instituciones-cambian-vida-a-ninos-con-cardiopatia-congenita/",
+   "imagen": "https://i0.wp.com/nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2024/02/21130845/PHOTO-2024-02-20-13-28-11-2.jpg?resize=1200%2C960&ssl=1",
+   "resumen": "Leer resumen de la noticia (IA) CLICK AQUÍ RESUMEN Analizando noticia... por favor espera. EL NUEVO DIARIO, SANTO DOMINGO.- El Programa Regalo de Vida, del Rotary Club de Santo Domingo, en colaboración con Gift of Life International (GOLI), ha continuado su incansable labor en la atención de niños con cardiopatía congé",
+   "extracto": [
+    "EL NUEVO DIARIO, SANTO DOMINGO.- El Programa Regalo de Vida, del Rotary Club de Santo Domingo, en colaboración con Gift of Life International (GOLI), ha continuado su incansable labor en la atención de niños con cardiopatía congénita.",
+    "En su visita más reciente, un equipo médico compuesto por especialistas de primer nivel provenientes de Estados Unidos y Canadá llevó a cabo una serie de intervenciones quirúrgicas y procedimientos cardíacos en el Centro Cardiovascular de Cedimat.",
+    "Desde 1984 el Programa Regalo de Vida ha sido un faro de esperanza para familias cuyos hijos nacen con esta condición, brindándoles acceso a tratamientos y procedimientos que de otra manera no estarían disponibles. En colaboración con GOLI y con el apoyo de la Fundación Rotaria, el Rotary Club de Santo Domingo ha marcado una diferencia significativa en la vida de numerosos niños y sus familias."
+   ],
+   "foto": "img/sqi5fp.webp",
+   "intentos": 1,
+   "v": 2
+  },
+  {
    "titulo": "Distrito 4060 de Rotary International realiza panel sobre violencia contra la mujer",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQY29Hc3RUVktXeWZYQXhZbDJqLUNldWpjcUdLVmZBLXFrcmN3cU91cTVUSWFwd09lLV9NZlNPV2NUX0F0QlQ4b25VWHFDNTg4MDBhX1Z5OU9sdktBaUZ3SHg1bjNlMkhnMDR0bkNNcDNfa0w5TWo0ZVRSVGtTclM5ZEFkWDVHSjZ3THJlRU1ITmV1NG9jczR5OXNzT25NNTI0NEdQcUlPUy1JNzQxdS00SnREdFFTZ3B1SHNiQlZWNmnSAcYBQVVfeXFMUGJ4Q1VUZV9uTmZwQTc0ZTM5YUlpaHNnQ1ZmZ0huSnc4NVdQazcxWjB5SjAyTlZYWUE2d3NNa3JseEdaeEIxV1lvd2VyZWJWODNsVmhQTE5ncW5mN3BJUDBIWnhiNXFYREJHanFub3BvQ1NSRnd1ZjJaYjZwTWtfY0E0eVhyQnhyS3EzQnZyM0hJOXY1a2FxNnhOenFCaVQ0dFlZcFc4UjJoZ3RneUMwOFBvOUR3RG9TUEhIY0Q3czRDcHdjZzRR?oc=5",
    "fuente": "Diario Libre",
@@ -1701,7 +1722,7 @@
    "id": "1iq9ll1",
    "revisado": true,
    "original": "https://www.elcaribe.com.do/panorama/pais/club-rotario-santo-domingo-colonial-juramenta-nueva-directiva-2019-2020/",
-   "intentos": 1
+   "intentos": 2
   },
   {
    "titulo": "Club Rotario Barahona reconoce director CONAVIHSIDA Víctor Terrero",
