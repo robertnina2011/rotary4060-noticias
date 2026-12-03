@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-02T08:22:04.586Z",
- "total": 125,
+ "actualizado": "2026-12-03T13:00:20.021Z",
+ "total": 126,
  "noticias": [
   {
    "titulo": "Gestión de documentos para la Conferencia Distrital en alta mar",
@@ -1505,7 +1505,8 @@
    "visto": "2026-12-02T08:21:57.473Z",
    "id": "6azb69",
    "revisado": true,
-   "intentos": 1
+   "intentos": 2,
+   "original": "https://www.elcaribe.com.do/gente/sociales/club-rotario-maguana-arriba-a-su-44-aniversario/"
   },
   {
    "titulo": "Rotary Colonial dona equipos para Sala de Lactancia Materna",
@@ -1754,7 +1755,8 @@
    "id": "1iq9ll1",
    "revisado": true,
    "original": "https://www.elcaribe.com.do/panorama/pais/club-rotario-santo-domingo-colonial-juramenta-nueva-directiva-2019-2020/",
-   "intentos": 4
+   "intentos": 5,
+   "v": 2
   },
   {
    "titulo": "Club Rotario Barahona reconoce director CONAVIHSIDA Víctor Terrero",
@@ -2165,6 +2167,27 @@
     "El invitado especial fue el exlegislador y exministro Pelegrín Castillo, quien disertó sobre los desafíos de la República Dominicana; entre ellos: abordó las problemáticas sobre el petróleo, potabilidad del agua, y otros rubros que, a su entender son de vital importancia para el desarrollo saludable de esta nación."
    ],
    "foto": "img/1qch7a6.webp",
+   "intentos": 1,
+   "v": 2
+  },
+  {
+   "titulo": "Rotary brinda con mujeres en su día",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUjdGaENEemRjT1M1MHhnV2k2ZkhaamZqYTM3UDFvUm9SZl9KQmFpb0Fnb203OEJhT3JDV0xJaHl3ZGNReFlOVGpYeThNd25QcTNXWHZfTWNBcnI5UlZ3YkFWdVA1OTBJcmlSekYxb2dpeUFJMW52Nk5hdjFHcy1XRDkwczlOZzJlVjZoME4zbVEwb2I0SGFDZFcwX23SAaIBQVVfeXFMT05pSmZvbVFZYnpNSnNNSnQydVh2aFpRRkVHR01wQkRacGxSSFlZSVVQVkFCZUExbGhuZElEbjhlX19tT2xvV0RTRVBCZDZHN2NmeDNYcTBDVUNWTEEwSkhEOHhfMy1nRlV2aDRUSjR5QktjNnJZMmJIUFpBb0xfQS1WbXMycmJpdURVWjZhbHdBUWt3LVllNnZZd3hfUTVDWFZR?oc=5",
+   "fuente": "Listín Diario",
+   "fecha": "2016-03-14T07:00:00.000Z",
+   "tipo": "prensa",
+   "visto": "2026-12-03T13:00:19.121Z",
+   "id": "10eas0",
+   "revisado": true,
+   "original": "https://listindiario.com/las-sociales/2016/03/14/411532/rotary-brinda-con-mujeres-en-su-dia.html",
+   "imagen": "https://listindiario.com/files/main_image/uploads/2016/03/14/6432defc36f4c.jpeg",
+   "resumen": "El Distrito 4060 de Rotary Internacional conmemor&oacute; el D&iacute;a Internacional de la Mujer con el reconocimiento a 62 damas de la soc",
+   "extracto": [
+    "El Distrito 4060 de Rotary Internacional conmemoró el Día Internacional de la Mujer con el reconocimiento a 62 damas de la sociedad dominicana por ser mujeres líderes y sensibles a las necesidades de su comunidad, contribuyendo con su labor a elevar la participación equitativa de la mujer.",
+    "La décima entrega de esta ceremonia conmemorativa fue dedicada a la dama rotaria Margarita Rodríguez de Montás, quien ha realizado grandes contribuciones, tanto en su vida profesional como en el movimiento Rotary en República Dominicana.",
+    "Rosa Pichardo de Houellemont habló en nombre de las 62 damas reconocidas, manifestando su agradecimiento a Rotary por reconocer, estimular y fomentar el ideal de servicio como base de toda empresa digna."
+   ],
+   "foto": "img/10eas0.webp",
    "intentos": 1,
    "v": 2
   },
