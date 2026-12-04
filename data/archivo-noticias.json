@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-03T13:00:20.021Z",
- "total": 126,
+ "actualizado": "2026-12-04T19:30:42.496Z",
+ "total": 127,
  "noticias": [
   {
    "titulo": "Gestión de documentos para la Conferencia Distrital en alta mar",
@@ -1505,7 +1505,7 @@
    "visto": "2026-12-02T08:21:57.473Z",
    "id": "6azb69",
    "revisado": true,
-   "intentos": 2,
+   "intentos": 3,
    "original": "https://www.elcaribe.com.do/gente/sociales/club-rotario-maguana-arriba-a-su-44-aniversario/"
   },
   {
@@ -1622,6 +1622,27 @@
     "La doctora de Antropología, Catherine Colby, encargada de Proyectos Internacionales de Club Rotario de Chattanooga, explicó que en esta primera etapa tienen proyectado donar varias prótesis a personas necesitadas de una mano en Barahona y varias comarcas cercanas como forma de ayuda humanitaria."
    ],
    "foto": "img/uwe4sb.webp",
+   "intentos": 1,
+   "v": 2
+  },
+  {
+   "titulo": "Club Rotario de Santo Domingo reconoce a María Cristina Camilo",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQLXM1N0NWd1ZLXzNjX1EzcGpXeG1sVUp2blpkMy1OTG11dUlZbl80Q3o3cTNueUk4VjhVV2tudzJkdzh1eWR0bXRlSV85dFdIdjVCeEJXbHFyLVVPZ29QUnhqaGthSXpMQWxWLV9LUUF4U0NaakwyOXFjMldFWkN2MEFJclNuU0pBQ1M3U2hRZTdkTFNGM1JZZkJvVnQ?oc=5",
+   "fuente": "Ensegundos.do",
+   "fecha": "2021-04-27T07:00:00.000Z",
+   "tipo": "prensa",
+   "visto": "2026-12-04T19:30:41.206Z",
+   "id": "1fqg3v",
+   "revisado": true,
+   "original": "https://ensegundos.do/2021/04/27/club-rotario-de-santo-domingo-reconoce-a-maria-cristina-camilo/",
+   "imagen": "https://i0.wp.com/ensegundos.do/wp-content/uploads/2021/04/Maria-Cristina-Camilo-scaled.jpeg",
+   "resumen": "El Club Rotario Santo Domingo Bella Vista, en el marco de su programa de distinción a “Mujeres de Valores”, entregó un reconocimiento a María Cristina Camilo",
+   "extracto": [
+    "El Club Rotario Santo Domingo Bella Vista, en el marco de su programa de distinción a “Mujeres de Valores”, entregó un reconocimiento a María Cristina Camilo por ser la primera locutora dominicana, y por su larga y exitosa trayectoria en la comunicación.",
+    "La distinción fue entregada en un encuentro íntimo en su residencia con todos los protocolos de bioseguridad, en el cual Miriam Ortega, Marta Olivares, presidente y secretaria, respectivamente, y Olga de los Santos pasada presidenta, destacaron los dotes de comunicadora que tiene la homenajeada.",
+    "Con esa gran sonrisa que le caracteriza, María Cristina Camilo dijo “a medida que nos van pasando los años, nos vamos poniendo más sensibles, y todos mis reconocimientos los he agradecido de corazón, pero los que recibo ahora me llegan mucho más profundo. Por eso, tengo que decir con toda sinceridad que me siento muy, pero muy agradecida de que el Club Rotario Santo domingo Bella Vista me haya tomado en consideración”."
+   ],
+   "foto": "img/1fqg3v.webp",
    "intentos": 1,
    "v": 2
   },
