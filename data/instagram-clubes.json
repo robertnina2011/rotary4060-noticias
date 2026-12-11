@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T01:12:13.913Z",
+ "actualizado": "2026-12-11T03:59:42.606Z",
  "clubes": {
   "cotui": "rotaryclubcotui",
   "moca-2": "rotaractmoca",
@@ -270,9 +270,20 @@
   "rotaract4060": {
    "nombre": "Rotaract Distrito 4060 - República Dominicana 🇩🇴",
    "seguidores": 3160,
-   "total": 2490,
+   "total": 2491,
    "avatar": "ig/rotaract4060/perfil.webp",
    "posts": [
+    {
+     "code": "Dgv80GsAKP-",
+     "url": "https://www.instagram.com/p/Dgv80GsAKP-/",
+     "video": false,
+     "album": true,
+     "fecha": "2026-12-10T01:15:01.000Z",
+     "texto": "¿Sabías que tus contribuciones a La Fundación Rotaria pueden transformar vidas en la República Dominicana y alrededor del mundo? 🌎 La Fundación Rotaria es el brazo filantrópico de Rotary International que, mediante donaciones, subvenciones y alianzas estratégicas, hace posible l",
+     "likes": 38,
+     "comentarios": 2,
+     "img": "ig/rotaract4060/Dgv80GsAKP-.webp"
+    },
     {
      "code": "DgC2cbmJeQG",
      "url": "https://www.instagram.com/p/DgC2cbmJeQG/",
@@ -280,7 +291,7 @@
      "album": true,
      "fecha": "2026-11-22T12:53:32.000Z",
      "texto": "🎶 La música tiene el poder de expresar lo que las palabras no siempre consiguen decir. Detrás de cada melodía hay talento, pasión, disciplina y una historia que merece ser escuchada. Hoy celebramos a quienes, a través de sus instrumentos convierten emociones en arte y hacen de l",
-     "likes": 39,
+     "likes": 40,
      "comentarios": 5,
      "img": "ig/rotaract4060/DgC2cbmJeQG.webp"
     },
@@ -305,23 +316,12 @@
      "likes": 45,
      "comentarios": 1,
      "img": "ig/rotaract4060/Df7Tl_TEfx-.webp"
-    },
-    {
-     "code": "DfgUBwPAM4c",
-     "url": "https://www.instagram.com/p/DfgUBwPAM4c/",
-     "video": false,
-     "album": true,
-     "fecha": "2026-11-09T02:58:37.000Z",
-     "texto": "🌎💙 ¡NO TIENES QUE ESPERAR PARA CAMBIAR EL MUNDO! Miles de jóvenes alrededor del mundo ya están demostrando que el liderazgo, la amistad y el servicio pueden transformar comunidades. 🤝 En Interact y Rotaract puedes conocer personas, desarrollar tus habilidades, vivir nuevas exp",
-     "likes": 46,
-     "comentarios": 1,
-     "img": "ig/rotaract4060/DfgUBwPAM4c.webp"
     }
    ]
   },
   "interact4060": {
    "nombre": "Interact 4060",
-   "seguidores": 1072,
+   "seguidores": 1071,
    "total": 703,
    "avatar": "ig/interact4060/perfil.webp",
    "posts": [

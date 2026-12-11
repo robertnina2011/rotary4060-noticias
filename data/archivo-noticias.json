@@ -1,7 +1,28 @@
 {
- "actualizado": "2026-12-10T01:11:59.178Z",
- "total": 128,
+ "actualizado": "2026-12-11T03:59:28.208Z",
+ "total": 129,
  "noticias": [
+  {
+   "titulo": "Rotary Club Santo Domingo Quisqueya lleva agua potable y útiles escolares a Monseñor Nouel",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZFVkenBfZTdRX2Y3eWU5QXRDV0lLaTd0XzNGY0xjaXRNSWVjWHZOM0dPZ1lrVl9TeXdKS2EzZzVBcHB2WDNDQk8zSC1zRjhUVTBrN2VDT3JScnBDUjdZSTBMblV3OFB3SGlhb2cwSFExOXg5VWJlNS1nZ0JpQXktT1NiZXpBODdQc2owOFhCS1phVGxqZWJPSk1TT0NObU15VGtlMTVqOG5UcXQyWlBSTi1Vem5rTGl3?oc=5",
+   "fuente": "El Pregonero",
+   "fecha": "2026-12-10T13:19:06.000Z",
+   "tipo": "prensa",
+   "visto": "2026-12-11T03:59:26.959Z",
+   "id": "qxcte1",
+   "revisado": true,
+   "original": "https://elpregonerord.com/rotary-club-santo-domingo-quisqueya-lleva-agua-potable-y-utiles-escolares-a-monsenor-nouel/",
+   "imagen": "https://elpregonerord.com/wp-content/uploads/2026/12/IMG-20261209-WA0469.webp",
+   "resumen": "Elpregonerord.comRotary Club Santo Domingo Quisqueya lleva agua potable y útiles escolares a Monseñor Nouel",
+   "extracto": [
+    "El Pregonero, Santo Domingo. -El Rotary Club Santo Domingo Quisqueya , en alianza interinstitucional con Servicio para la Paz en la República Dominicana y con el respaldo de los Fondos Distritales Designados del Distrito Rotary 4060, entregó el proyecto de instalación de tinacos y filtros de agua en la comunidad de Juan Adrián, perteneciente al municipio de Piedra Blanca, provincia Monseñor Nouel.",
+    "La iniciativa beneficia a familias de esa comunidad con el acceso a un recurso esencial para la vida, como es el agua, contribuyendo a mejorar sus condiciones de bienestar y a fortalecer las acciones orientadas al desarrollo comunitario.",
+    "Además, como parte de la jornada de solidaridad, el Rotary Club Santo Domingo Quisqueya, junto a Servicio para la Paz, Confisa como aliado estratégico, colaboradores y allegados, realizó una donación de útiles escolares a 25 niños de la Escuela Juan Pablo Duarte, en la comunidad de Juan Adrián."
+   ],
+   "foto": "img/qxcte1.webp",
+   "intentos": 1,
+   "v": 2
+  },
   {
    "titulo": "Gestión de documentos para la Conferencia Distrital en alta mar",
    "url": "https://rotary4060.org/2026/11/gestion-de-documentos-para-la-conferencia-distrital-en-alta-mar/",
@@ -1728,7 +1749,7 @@
    "id": "1yshr5j",
    "revisado": true,
    "original": "https://www.diariodesalud.com.do/texto-diario/mostrar/1612528/club-rotario-republica-dominicana-conmemora-dia-mundial-contra-polio",
-   "intentos": 1
+   "intentos": 2
   },
   {
    "titulo": "Club Rotario Santo Domingo celebra sesión y reconoce a socias",
