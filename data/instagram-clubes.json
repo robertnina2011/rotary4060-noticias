@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T03:59:42.606Z",
+ "actualizado": "2026-12-12T03:51:53.582Z",
  "clubes": {
   "cotui": "rotaryclubcotui",
   "moca-2": "rotaractmoca",
@@ -83,7 +83,7 @@
      "album": true,
      "fecha": "2026-11-16T23:35:00.000Z",
      "texto": "💕 ¡Nuestra familia sigue creciendo! Seguimos sumando corazones dispuestos a servir y manos comprometidas con transformar nuestra comunidad. 🫶🏽 Hoy celebramos con mucha alegría la incorporación de Elvia García a nuestra familia Rotaract. ✨ Gracias, Elvia, por decir que sí al se",
-     "likes": 24,
+     "likes": 23,
      "comentarios": 3,
      "img": "ig/rotaractmoca/Df0jLcFoLRT.webp"
     },
@@ -280,7 +280,7 @@
      "album": true,
      "fecha": "2026-12-10T01:15:01.000Z",
      "texto": "¿Sabías que tus contribuciones a La Fundación Rotaria pueden transformar vidas en la República Dominicana y alrededor del mundo? 🌎 La Fundación Rotaria es el brazo filantrópico de Rotary International que, mediante donaciones, subvenciones y alianzas estratégicas, hace posible l",
-     "likes": 38,
+     "likes": 41,
      "comentarios": 2,
      "img": "ig/rotaract4060/Dgv80GsAKP-.webp"
     },
@@ -321,7 +321,7 @@
   },
   "interact4060": {
    "nombre": "Interact 4060",
-   "seguidores": 1071,
+   "seguidores": 1072,
    "total": 703,
    "avatar": "ig/interact4060/perfil.webp",
    "posts": [
