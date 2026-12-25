@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T17:29:29.436Z",
+ "actualizado": "2026-12-25T17:26:49.517Z",
  "clubes": {
   "cotui": "rotaryclubcotui",
   "moca-2": "rotaractmoca",
@@ -61,7 +61,7 @@
   },
   "rotaractmoca": {
    "nombre": "Rotaract Club de Moca | Distrito 4060",
-   "seguidores": 1201,
+   "seguidores": 1200,
    "total": 935,
    "avatar": "ig/rotaractmoca/perfil.webp",
    "posts": [
@@ -165,7 +165,7 @@
   },
   "clubrotaractsancristobal": {
    "nombre": "ROTARACT CLUB DE SAN CRISTÓBAL",
-   "seguidores": 1356,
+   "seguidores": 1354,
    "total": 673,
    "avatar": "ig/clubrotaractsancristobal/perfil.webp",
    "posts": [
@@ -217,7 +217,7 @@
   },
   "rotarydistrito4060": {
    "nombre": "Rotary 4060 - República Dominicana",
-   "seguidores": 1829,
+   "seguidores": 1828,
    "total": 694,
    "avatar": "ig/rotarydistrito4060/perfil.webp",
    "posts": [
@@ -270,9 +270,31 @@
   "rotaract4060": {
    "nombre": "Rotaract Distrito 4060 - República Dominicana 🇩🇴",
    "seguidores": 3156,
-   "total": 2491,
+   "total": 2493,
    "avatar": "ig/rotaract4060/perfil.webp",
    "posts": [
+    {
+     "code": "DhYS6e6SWNu",
+     "url": "https://www.instagram.com/p/DhYS6e6SWNu/",
+     "video": true,
+     "album": false,
+     "fecha": "2026-12-25T17:18:37.000Z",
+     "texto": "🎄✨ Así vivimos nuestra Cena de Navidad Distrital✨🎄 Una noche llena de risas, abrazos y hermandad, donde los clubes del Distrito 4060 nos reunimos como lo que somos: una gran familia. 💖 Gracias a cada club y a cada rotaractiano por decir presente, y a quienes hicieron posible e",
+     "likes": 7,
+     "comentarios": 1,
+     "img": "ig/rotaract4060/DhYS6e6SWNu.webp"
+    },
+    {
+     "code": "DhYRmg7JRsv",
+     "url": "https://www.instagram.com/p/DhYRmg7JRsv/",
+     "video": false,
+     "album": true,
+     "fecha": "2026-12-25T17:06:17.000Z",
+     "texto": "🎄✨ ¡Feliz Navidad, familia Rotaract!✨🎄 Hoy celebramos y agradecemos a cada rotaractiano que ha entregado su tiempo, su talento y su corazón al servicio. Gracias por hacer de este Distrito una verdadera familia. 💖 Nuestra Representante Distrital, Nicole Díaz Tineo, tiene un men",
+     "likes": 10,
+     "comentarios": 2,
+     "img": "ig/rotaract4060/DhYRmg7JRsv.webp"
+    },
     {
      "code": "Dgv80GsAKP-",
      "url": "https://www.instagram.com/p/Dgv80GsAKP-/",
@@ -294,34 +316,12 @@
      "likes": 40,
      "comentarios": 5,
      "img": "ig/rotaract4060/DgC2cbmJeQG.webp"
-    },
-    {
-     "code": "DgAZv-WDYCB",
-     "url": "https://www.instagram.com/p/DgAZv-WDYCB/",
-     "video": false,
-     "album": false,
-     "fecha": "2026-11-21T14:04:53.000Z",
-     "texto": "Este 23 de noviembre nos unimos al foro “Infancia sin Fronteras”, convocado por Rotaract Distrito 4060, para conversar sobre la protección integral y la promoción de los derechos de la niñez. Durante el foro se abordarán cinco ejes temáticos: 🟠 Protección integral de la niñez: a",
-     "likes": 0,
-     "comentarios": 1,
-     "img": "ig/rotaract4060/DgAZv-WDYCB.webp"
-    },
-    {
-     "code": "Df7Tl_TEfx-",
-     "url": "https://www.instagram.com/p/Df7Tl_TEfx-/",
-     "video": false,
-     "album": true,
-     "fecha": "2026-11-19T14:34:19.000Z",
-     "texto": "🇩🇴 Hay experiencias que se disfrutan, pero hay otras que se convierten en historias para toda la vida. ¿Has escuchado hablar del Trip Dominicano? 👀 Más que un viaje, es una oportunidad para conectar con rotaractianos de diferentes lugares, descubrir la riqueza de nuestra cultu",
-     "likes": 45,
-     "comentarios": 1,
-     "img": "ig/rotaract4060/Df7Tl_TEfx-.webp"
     }
    ]
   },
   "interact4060": {
    "nombre": "Interact 4060",
-   "seguidores": 1078,
+   "seguidores": 1077,
    "total": 704,
    "avatar": "ig/interact4060/perfil.webp",
    "posts": [
