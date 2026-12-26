@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T17:26:49.517Z",
+ "actualizado": "2026-12-26T16:43:25.987Z",
  "clubes": {
   "cotui": "rotaryclubcotui",
   "moca-2": "rotaractmoca",
@@ -61,7 +61,7 @@
   },
   "rotaractmoca": {
    "nombre": "Rotaract Club de Moca | Distrito 4060",
-   "seguidores": 1200,
+   "seguidores": 1199,
    "total": 935,
    "avatar": "ig/rotaractmoca/perfil.webp",
    "posts": [
@@ -217,7 +217,7 @@
   },
   "rotarydistrito4060": {
    "nombre": "Rotary 4060 - República Dominicana",
-   "seguidores": 1828,
+   "seguidores": 1829,
    "total": 694,
    "avatar": "ig/rotarydistrito4060/perfil.webp",
    "posts": [
@@ -269,10 +269,21 @@
   },
   "rotaract4060": {
    "nombre": "Rotaract Distrito 4060 - República Dominicana 🇩🇴",
-   "seguidores": 3156,
-   "total": 2493,
+   "seguidores": 3157,
+   "total": 2494,
    "avatar": "ig/rotaract4060/perfil.webp",
    "posts": [
+    {
+     "code": "DhYU0M5khIV",
+     "url": "https://www.instagram.com/p/DhYU0M5khIV/",
+     "video": false,
+     "album": true,
+     "fecha": "2026-12-25T17:34:22.000Z",
+     "texto": "🥂✨ ¡Feliz Año Nuevo, familia Rotaract! ✨🥂 Cerramos el año con el corazón lleno de gratitud. Gracias por cada jornada de servicio, por su entrega y por la hermandad que nos une. ¡Felicidades por todo lo que hemos logrado juntos! 💖 Nuestra Vice Representante Distrital, Arianny R",
+     "likes": 49,
+     "comentarios": 3,
+     "img": "ig/rotaract4060/DhYU0M5khIV.webp"
+    },
     {
      "code": "DhYS6e6SWNu",
      "url": "https://www.instagram.com/p/DhYS6e6SWNu/",
@@ -280,8 +291,8 @@
      "album": false,
      "fecha": "2026-12-25T17:18:37.000Z",
      "texto": "🎄✨ Así vivimos nuestra Cena de Navidad Distrital✨🎄 Una noche llena de risas, abrazos y hermandad, donde los clubes del Distrito 4060 nos reunimos como lo que somos: una gran familia. 💖 Gracias a cada club y a cada rotaractiano por decir presente, y a quienes hicieron posible e",
-     "likes": 7,
-     "comentarios": 1,
+     "likes": 30,
+     "comentarios": 3,
      "img": "ig/rotaract4060/DhYS6e6SWNu.webp"
     },
     {
@@ -291,8 +302,8 @@
      "album": true,
      "fecha": "2026-12-25T17:06:17.000Z",
      "texto": "🎄✨ ¡Feliz Navidad, familia Rotaract!✨🎄 Hoy celebramos y agradecemos a cada rotaractiano que ha entregado su tiempo, su talento y su corazón al servicio. Gracias por hacer de este Distrito una verdadera familia. 💖 Nuestra Representante Distrital, Nicole Díaz Tineo, tiene un men",
-     "likes": 10,
-     "comentarios": 2,
+     "likes": 41,
+     "comentarios": 3,
      "img": "ig/rotaract4060/DhYRmg7JRsv.webp"
     },
     {
@@ -305,17 +316,6 @@
      "likes": 44,
      "comentarios": 2,
      "img": "ig/rotaract4060/Dgv80GsAKP-.webp"
-    },
-    {
-     "code": "DgC2cbmJeQG",
-     "url": "https://www.instagram.com/p/DgC2cbmJeQG/",
-     "video": false,
-     "album": true,
-     "fecha": "2026-11-22T12:53:32.000Z",
-     "texto": "🎶 La música tiene el poder de expresar lo que las palabras no siempre consiguen decir. Detrás de cada melodía hay talento, pasión, disciplina y una historia que merece ser escuchada. Hoy celebramos a quienes, a través de sus instrumentos convierten emociones en arte y hacen de l",
-     "likes": 40,
-     "comentarios": 5,
-     "img": "ig/rotaract4060/DgC2cbmJeQG.webp"
     }
    ]
   },
